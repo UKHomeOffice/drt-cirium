@@ -13,7 +13,7 @@ object AppDependencies {
     "org.apache.pekko"          %% "pekko-stream"          % pekkoVersion,
     "org.apache.pekko"          %% "pekko-slf4j"           % pekkoVersion,
     "org.apache.pekko"          %% "pekko-pki"             % pekkoVersion,
-    "ch.qos.logback"             % "logback-classic"       % "1.6.7",
+    "ch.qos.logback"             % "logback-classic"       % "1.6.8",
     "joda-time"                  % "joda-time"             % "2.15.1",
     "ch.qos.logback.contrib"     % "logback-json-classic"  % logbackContribVersion,
     "ch.qos.logback.contrib"     % "logback-jackson"       % logbackContribVersion,
